@@ -1,0 +1,23 @@
+{
+  "type": "object",
+  "properties": {
+    "urgency_analysis": {
+      "type": "string"
+    },
+    "action_items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "task_id": { "type": "integer" },
+          "title": { "type": "string" },
+          "priority_score": { "type": "integer" },
+          "estimated_minutes": { "type": "integer" },
+          "automated_deliverable": { "type": "string" }
+        },
+        "required": ["task_id", "title", "priority_score", "estimated_minutes", "automated_deliverable"]
+      }
+    }
+  },
+  "required": ["urgency_analysis", "action_items"]
+}
